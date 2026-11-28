@@ -79,6 +79,6 @@ By the end of this exercise, you will be able to:
     -e DBPASSWORD=admin \
     -e DBHOST=172.16.0.2 \
     -e DB=dockerdb \
-    webapp:latest
+    webapplication:latest
    
 9. using your web browser try to access to your application using **http://localhost:80**  or **http://<dock-host-ip>:80** 
